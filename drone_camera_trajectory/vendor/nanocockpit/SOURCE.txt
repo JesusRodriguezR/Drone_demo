@@ -1,0 +1,2 @@
+https://codeload.github.com/idsia-robotics/nanocockpit/zip/refs/heads/main
+Upstream main snapshot; unmodified Python sources.

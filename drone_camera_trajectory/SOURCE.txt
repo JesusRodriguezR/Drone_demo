@@ -1,0 +1,4 @@
+cpx_tcp.py: copia sin modificar de https://github.com/JesusRodriguezR/CBF_drone
+Ruta original: recovery/mixed_reality/PimientoAR/Content/Python/cpx_tcp.py
+Los archivos vendor/nanocockpit conservan su licencia y SOURCE.txt oficiales.
+Resto del codigo: copia del proyecto experiments; el visor usa cpx_tcp.py local.
